@@ -1,0 +1,13 @@
+station,series,n,adf_stat,adf_p,adf_lags,kpss_stat,kpss_p,conclusion
+Grand Forks,"horária, nível",19943,-5.5924,0.0,46,4.203,0.01,inconclusivo (ADF e KPSS rejeitam)
+Grand Forks,"horária, 1ª diferença",19942,-12.0398,0.0,31,0.0226,0.1,estacionária
+Grand Forks,"diária, nível",3111,-6.9472,0.0,4,0.5583,0.0285,inconclusivo (ADF e KPSS rejeitam)
+Grand Forks,"diária, 1ª diferença",3110,-19.5882,0.0,5,0.0085,0.1,estacionária
+Drayton,"horária, nível",11352,-3.7154,0.0039,30,3.2588,0.01,inconclusivo (ADF e KPSS rejeitam)
+Drayton,"horária, 1ª diferença",11351,-6.0344,0.0,29,0.0915,0.1,estacionária
+Drayton,"diária, nível",3111,-5.5559,0.0,8,0.4765,0.0469,inconclusivo (ADF e KPSS rejeitam)
+Drayton,"diária, 1ª diferença",3110,-17.0227,0.0,7,0.0115,0.1,estacionária
+Pembina,"horária, nível",17678,-4.2366,0.0006,25,5.0147,0.01,inconclusivo (ADF e KPSS rejeitam)
+Pembina,"horária, 1ª diferença",17677,-10.6561,0.0,24,0.1059,0.1,estacionária
+Pembina,"diária, nível",3111,-5.5392,0.0,4,0.5526,0.0298,inconclusivo (ADF e KPSS rejeitam)
+Pembina,"diária, 1ª diferença",3110,-17.4487,0.0,5,0.0137,0.1,estacionária

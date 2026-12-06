@@ -4,10 +4,15 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 
-# gerados pelos scripts (as figuras do README ficam em docs/figures/)
+# extensão do Rio Uruguai, gerada pelos scripts
 data/processed/uruguai/
 data/raw/ana/
-results/
+results/*/uruguai/
+
+# partes intermediárias, já reunidas em results/predictions/<modelo>.parquet e results/tables/rf_grid.csv
+results/predictions/nn_parts/
+results/predictions/_rf_*.parquet
+results/tables/rf_grid_*.csv
 
 # editor e sistema
 .vscode/

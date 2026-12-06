@@ -1,0 +1,50 @@
+[I 2026-10-16 21:49:20,709] A new study created in RDB with name: tcn_pembina
+[tcn pembina] trial 0: RMSE val=0.2206 L=43 {'lr': 0.0012520653814999472, 'dropout': 0.21455680991172585, 'units': 96, 'kernel': 4, 'blocks_k4': 3} (32 épocas, 83 s)
+[I 2026-10-16 21:50:46,373] Trial 0 finished with value: 0.2206417017167965 and parameters: {'lr': 0.0012520653814999472, 'dropout': 0.21455680991172585, 'units': 96, 'kernel': 4, 'blocks_k4': 3}. Best is trial 0 with value: 0.2206417017167965.
+[tcn pembina] trial 1: RMSE val=0.2176 L=57 {'lr': 0.0019578897201213002, 'dropout': 0.13127616337880774, 'units': 128, 'kernel': 5, 'blocks_k5': 3} (39 épocas, 150 s)
+[I 2026-10-16 21:53:16,198] Trial 1 finished with value: 0.21761499907238496 and parameters: {'lr': 0.0019578897201213002, 'dropout': 0.13127616337880774, 'units': 128, 'kernel': 5, 'blocks_k5': 3}. Best is trial 1 with value: 0.21761499907238496.
+[tcn pembina] trial 2: RMSE val=0.2229 L=57 {'lr': 0.0038322168504927897, 'dropout': 0.15866847592587133, 'units': 96, 'kernel': 5, 'blocks_k5': 3} (37 épocas, 104 s)
+[I 2026-10-16 21:55:00,085] Trial 2 finished with value: 0.22285832109924764 and parameters: {'lr': 0.0038322168504927897, 'dropout': 0.15866847592587133, 'units': 96, 'kernel': 5, 'blocks_k5': 3}. Best is trial 1 with value: 0.21761499907238496.
+[tcn pembina] trial 3: RMSE val=0.2058 L=121 {'lr': 0.0001493683554419846, 'dropout': 0.006065519232097715, 'units': 128, 'kernel': 5, 'blocks_k5': 4} (25 épocas, 137 s)
+[I 2026-10-16 21:57:17,610] Trial 3 finished with value: 0.20580348969356424 and parameters: {'lr': 0.0001493683554419846, 'dropout': 0.006065519232097715, 'units': 128, 'kernel': 5, 'blocks_k5': 4}. Best is trial 3 with value: 0.20580348969356424.
+[I 2026-10-16 21:57:31,189] Trial 4 pruned. 
+[I 2026-10-16 21:58:21,242] Trial 5 pruned. 
+[I 2026-10-16 21:58:32,105] Trial 6 pruned. 
+[tcn pembina] trial 7: RMSE val=0.2077 L=121 {'lr': 0.0017189806743319388, 'dropout': 0.1836287168167264, 'units': 96, 'kernel': 5, 'blocks_k5': 4} (40 épocas, 151 s)
+[I 2026-10-16 22:01:03,513] Trial 7 finished with value: 0.20773977903569488 and parameters: {'lr': 0.0017189806743319388, 'dropout': 0.1836287168167264, 'units': 96, 'kernel': 5, 'blocks_k5': 4}. Best is trial 3 with value: 0.20580348969356424.
+[I 2026-10-16 22:01:26,045] Trial 8 pruned. 
+[tcn pembina] trial 9: RMSE val=0.2213 L=61 {'lr': 0.002194197617900577, 'dropout': 0.06311476832215226, 'units': 32, 'kernel': 3, 'blocks_k3': 4} (18 épocas, 30 s)
+[I 2026-10-16 22:01:56,135] Trial 9 finished with value: 0.22133435126363113 and parameters: {'lr': 0.002194197617900577, 'dropout': 0.06311476832215226, 'units': 32, 'kernel': 3, 'blocks_k3': 4}. Best is trial 3 with value: 0.20580348969356424.
+[tcn pembina] trial 10: RMSE val=0.2067 L=121 {'lr': 0.00031952640776225364, 'dropout': 0.05440411505801426, 'units': 128, 'kernel': 5, 'blocks_k5': 4} (25 épocas, 122 s)
+[I 2026-10-16 22:03:58,224] Trial 10 finished with value: 0.206673176927463 and parameters: {'lr': 0.00031952640776225364, 'dropout': 0.05440411505801426, 'units': 128, 'kernel': 5, 'blocks_k5': 4}. Best is trial 3 with value: 0.20580348969356424.
+[tcn pembina] trial 11: RMSE val=0.2069 L=121 {'lr': 0.00020957118029648925, 'dropout': 0.0256759276942493, 'units': 128, 'kernel': 5, 'blocks_k5': 4} (25 épocas, 128 s)
+[I 2026-10-16 22:06:06,955] Trial 11 finished with value: 0.20693066994000645 and parameters: {'lr': 0.00020957118029648925, 'dropout': 0.0256759276942493, 'units': 128, 'kernel': 5, 'blocks_k5': 4}. Best is trial 3 with value: 0.20580348969356424.
+[I 2026-10-16 22:06:39,319] Trial 12 pruned. 
+[I 2026-10-16 22:07:03,947] Trial 13 pruned. 
+[I 2026-10-16 22:07:22,901] Trial 14 pruned. 
+[tcn pembina] melhor configuração: {'lr': 0.0001493683554419846, 'dropout': 0.006065519232097715, 'units': 128, 'kernel': 5, 'blocks': 4, 'L': 121}
+[tcn pembina] final h=6 seed=0: 28 épocas, 154 s
+[tcn pembina] final h=6 seed=1: 33 épocas, 170 s
+[tcn pembina] final h=6 seed=2: 30 épocas, 154 s
+[tcn pembina] final h=6 seed=3: 28 épocas, 140 s
+[tcn pembina] final h=6 seed=4: 27 épocas, 131 s
+[tcn pembina] final h=12 seed=0: 37 épocas, 183 s
+[tcn pembina] final h=12 seed=1: 46 épocas, 219 s
+[tcn pembina] final h=12 seed=2: 49 épocas, 261 s
+[tcn pembina] final h=12 seed=3: 43 épocas, 239 s
+[tcn pembina] final h=12 seed=4: 38 épocas, 209 s
+[tcn pembina] final h=24 seed=0: 37 épocas, 209 s
+[tcn pembina] final h=24 seed=1: 61 épocas, 331 s
+[tcn pembina] final h=24 seed=2: 54 épocas, 290 s
+[tcn pembina] final h=24 seed=3: 36 épocas, 200 s
+[tcn pembina] final h=24 seed=4: 38 épocas, 208 s
+[tcn pembina] final h=72 seed=0: 49 épocas, 259 s
+[tcn pembina] final h=72 seed=1: 35 épocas, 180 s
+[tcn pembina] final h=72 seed=2: 37 épocas, 185 s
+[tcn pembina] final h=72 seed=3: 39 épocas, 192 s
+[tcn pembina] final h=72 seed=4: 32 épocas, 158 s
+[tcn pembina] final h=168 seed=0: 38 épocas, 184 s
+[tcn pembina] final h=168 seed=1: 35 épocas, 177 s
+[tcn pembina] final h=168 seed=2: 34 épocas, 170 s
+[tcn pembina] final h=168 seed=3: 38 épocas, 188 s
+[tcn pembina] final h=168 seed=4: 39 épocas, 193 s

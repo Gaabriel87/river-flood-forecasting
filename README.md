@@ -7,7 +7,8 @@ Código e dados do artigo **"Previsão de nível de rio para alerta de cheias"**
 Atashi et al. (2022) no Red River of the North (EUA). São comparados sete modelos (random walk, SARIMA, Random Forest,
 MLP, LSTM, GRU e TCN) na previsão do nível horário de três estações do USGS, em horizontes de 6 h a 1 semana.
 
-Todo número, tabela e figura do artigo sai destes scripts, a partir dos dados brutos incluídos no repositório.
+Todo número, tabela e figura do artigo sai destes scripts, a partir dos dados brutos incluídos no repositório. Os
+resultados já calculados estão em [`results/`](results), então não é preciso treinar os modelos para consultá-los.
 
 ![Nível horário nas três estações, com a divisão em treino, validação e teste](docs/figures/fig_series.png)
 
@@ -121,7 +122,8 @@ python -m pip install -r requirements.txt
 
 No Linux ou macOS, ative com `source .venv/bin/activate`.
 
-Estes três comandos levam cerca de 1 minuto e avaliam o random walk, a referência que os outros modelos precisam superar:
+Estes três comandos levam poucos minutos. Eles refazem os dados processados e o random walk, a referência que os outros
+modelos precisam superar, e montam o relatório da validação com as previsões já salvas dos demais modelos:
 
 ```bash
 python src/preprocess.py
@@ -129,7 +131,7 @@ python src/random_walk.py
 python src/final_report.py val
 ```
 
-O RMSE na **validação**, em pés, deve ser este:
+O RMSE do random walk na **validação**, em pés, deve ser este:
 
 | Estação | 6 h | 12 h | 1 dia | 3 dias | 1 semana |
 |---|---|---|---|---|---|
@@ -137,7 +139,7 @@ O RMSE na **validação**, em pés, deve ser este:
 | Drayton | 0,143 | 0,282 | 0,551 | 1,513 | 2,968 |
 | Pembina | 0,159 | 0,316 | 0,621 | 1,718 | 3,423 |
 
-`final_report.py` usa os modelos que já tiverem previsões salvas; os demais entram conforme forem treinados.
+`final_report.py` usa todos os modelos com previsões em `results/predictions/`.
 
 <details>
 <summary>Erro <code>OSError: [Errno 2] No such file or directory</code> ao instalar no Windows</summary>
@@ -158,7 +160,7 @@ tests/               testes automáticos
 docs/figures/        figuras deste README
 requirements.txt     versões exatas das bibliotecas
 
-Criadas ao rodar (fora do Git):
+Resultados do artigo, gerados pelos scripts:
 results/tables/      tabelas (CSV)
 results/figures/     figuras (PNG)
 results/predictions/ previsões de validação e teste de cada modelo (Parquet)
@@ -199,6 +201,11 @@ Rode os comandos na raiz do repositório, com o ambiente ativado. Os tempos são
 Os passos 5 a 8 são independentes entre si e podem rodar em
 qualquer ordem depois do passo 2. O passo 8 é retomável: se for interrompido, rode `run-all` de novo; ele aproveita as
 tentativas do Optuna já salvas em `results/optuna/` e pula os treinos finais já concluídos.
+
+Como `results/` acompanha o repositório, os passos 9 a 11 rodam sem treinar nada. Para repetir também a busca de
+hiperparâmetros das redes, apague `results/optuna/` antes do passo 8; sem isso, ele reaproveita a busca do artigo e refaz
+só os treinos finais. Os scripts sobrescrevem os arquivos de `results/`; para voltar aos do artigo, use
+`git restore results`.
 
 ### Sobre o conjunto de teste
 

@@ -1,0 +1,4 @@
+station,n,bound95,acf_level_lag24,acf_level_lag168,acf_level_lag200,acf_d1_lag1,acf_d1_lag24,acf_d1_lag48,pacf_d1_lag1,pacf_d1_lag2,pacf_d1_lag3,pacf_d1_lag24,pacf_d1_last_above_0.05,pacf_d1_last_above_0.10,pacf_d1_first_below_bound,acf_d1_last_above_0.05
+Grand Forks,19942,0.0139,0.9878,0.7,0.6441,0.8718,0.688,0.454,0.8718,0.4216,0.3118,-0.025,8,5,9,200
+Drayton,11351,0.0184,0.9928,0.8292,0.7841,0.7077,0.6893,0.5612,0.7077,0.5769,0.4438,-0.0249,8,6,10,200
+Pembina,17677,0.0147,0.9902,0.8139,0.7726,0.9445,0.7159,0.4943,0.9445,0.5303,0.2829,-0.012,8,3,17,200

@@ -1,0 +1,22 @@
+station,model,6 h,12 h,1 dia,3 dias,1 semana
+Drayton,Random Walk,nan,nan,nan,nan,nan
+Drayton,SARIMA,nan,nan,nan,nan,nan
+Drayton,Random Forest,nan,nan,nan,nan,nan
+Drayton,MLP,nan,nan,nan,nan,nan
+Drayton,LSTM,nan,nan,nan,nan,nan
+Drayton,GRU,nan,nan,nan,nan,nan
+Drayton,TCN,nan,nan,nan,nan,nan
+Grand Forks,Random Walk,nan,nan,nan,nan,nan
+Grand Forks,SARIMA,nan,nan,nan,nan,nan
+Grand Forks,Random Forest,nan,nan,nan,nan,nan
+Grand Forks,MLP,nan,nan,nan,nan,nan
+Grand Forks,LSTM,nan,nan,nan,nan,nan
+Grand Forks,GRU,nan,nan,nan,nan,nan
+Grand Forks,TCN,nan,nan,nan,nan,nan
+Pembina,Random Walk,0.251,0.527,1.148,4.125,9.825
+Pembina,SARIMA,0.090,0.170,0.422,2.312,7.401
+Pembina,Random Forest,0.095,0.229,0.499,2.141,8.650
+Pembina,MLP,0.088,0.168,0.405,2.138,7.041
+Pembina,LSTM,0.082,0.173,0.407,1.685,6.197
+Pembina,GRU,0.083,0.180,0.403,1.612,5.892
+Pembina,TCN,0.088,0.166,0.382,1.802,6.624

@@ -1,0 +1,4 @@
+upstream,downstream,n,lag_max_h,corr_max,corr_lag0
+Grand Forks,Drayton,66886,29,0.619,0.525
+Drayton,Pembina,67224,7,0.747,0.736
+Grand Forks,Pembina,72305,51,0.512,0.419

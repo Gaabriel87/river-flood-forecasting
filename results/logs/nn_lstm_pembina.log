@@ -1,0 +1,46 @@
+[I 2026-10-17 04:19:39,746] A new study created in RDB with name: lstm_pembina
+[lstm pembina] trial 0: RMSE val=0.2159 L=120 {'lr': 0.0012520653814999472, 'dropout': 0.21455680991172585, 'units': 96, 'L': 120, 'layers': 2} (40 épocas, 359 s)
+[I 2026-10-17 04:25:47,956] Trial 0 finished with value: 0.21586680921120183 and parameters: {'lr': 0.0012520653814999472, 'dropout': 0.21455680991172585, 'units': 96, 'L': 120, 'layers': 2}. Best is trial 0 with value: 0.21586680921120183.
+[lstm pembina] trial 1: RMSE val=0.2153 L=168 {'lr': 0.0019578897201213002, 'dropout': 0.13127616337880774, 'units': 128, 'L': 168, 'layers': 2} (35 épocas, 592 s)
+[I 2026-10-17 04:35:49,907] Trial 1 finished with value: 0.2152696724182939 and parameters: {'lr': 0.0019578897201213002, 'dropout': 0.13127616337880774, 'units': 128, 'L': 168, 'layers': 2}. Best is trial 1 with value: 0.2152696724182939.
+[lstm pembina] trial 2: RMSE val=0.2140 L=168 {'lr': 0.0038322168504927897, 'dropout': 0.15866847592587133, 'units': 96, 'L': 168, 'layers': 1} (40 épocas, 152 s)
+[I 2026-10-17 04:38:25,171] Trial 2 finished with value: 0.2140188078474181 and parameters: {'lr': 0.0038322168504927897, 'dropout': 0.15866847592587133, 'units': 96, 'L': 168, 'layers': 1}. Best is trial 2 with value: 0.2140188078474181.
+[I 2026-10-17 04:40:29,246] Trial 3 pruned. 
+[I 2026-10-17 04:41:17,148] Trial 4 pruned. 
+[I 2026-10-17 04:44:25,133] Trial 5 pruned. 
+[I 2026-10-17 04:44:35,210] Trial 6 pruned. 
+[I 2026-10-17 04:46:14,472] Trial 7 pruned. 
+[I 2026-10-17 04:46:57,272] Trial 8 pruned. 
+[I 2026-10-17 04:47:06,753] Trial 9 pruned. 
+[I 2026-10-17 04:47:29,230] Trial 10 pruned. 
+[I 2026-10-17 04:51:46,388] Trial 11 pruned. 
+[lstm pembina] trial 12: RMSE val=0.2233 L=144 {'lr': 0.006682273402986672, 'dropout': 0.13567595433013813, 'units': 128, 'L': 144, 'layers': 3} (14 épocas, 291 s)
+[I 2026-10-17 04:56:48,717] Trial 12 finished with value: 0.2233053592305174 and parameters: {'lr': 0.006682273402986672, 'dropout': 0.13567595433013813, 'units': 128, 'L': 144, 'layers': 3}. Best is trial 2 with value: 0.2140188078474181.
+[I 2026-10-17 04:57:15,573] Trial 13 pruned. 
+[I 2026-10-17 04:57:37,873] Trial 14 pruned. 
+[lstm pembina] melhor configuração: {'lr': 0.0038322168504927897, 'dropout': 0.15866847592587133, 'units': 96, 'L': 168, 'layers': 1}
+[lstm pembina] final h=6 seed=0: 78 épocas, 286 s
+[lstm pembina] final h=6 seed=1: 81 épocas, 297 s
+[lstm pembina] final h=6 seed=2: 78 épocas, 287 s
+[lstm pembina] final h=6 seed=3: 123 épocas, 452 s
+[lstm pembina] final h=6 seed=4: 66 épocas, 243 s
+[lstm pembina] final h=12 seed=0: 88 épocas, 326 s
+[lstm pembina] final h=12 seed=1: 60 épocas, 221 s
+[lstm pembina] final h=12 seed=2: 60 épocas, 221 s
+[lstm pembina] final h=12 seed=3: 67 épocas, 251 s
+[lstm pembina] final h=12 seed=4: 69 épocas, 253 s
+[lstm pembina] final h=24 seed=0: 79 épocas, 291 s
+[lstm pembina] final h=24 seed=1: 99 épocas, 364 s
+[lstm pembina] final h=24 seed=2: 73 épocas, 271 s
+[lstm pembina] final h=24 seed=3: 75 épocas, 275 s
+[lstm pembina] final h=24 seed=4: 57 épocas, 209 s
+[lstm pembina] final h=72 seed=0: 50 épocas, 181 s
+[lstm pembina] final h=72 seed=1: 65 épocas, 235 s
+[lstm pembina] final h=72 seed=2: 81 épocas, 298 s
+[lstm pembina] final h=72 seed=3: 61 épocas, 221 s
+[lstm pembina] final h=72 seed=4: 60 épocas, 216 s
+[lstm pembina] final h=168 seed=0: 84 épocas, 296 s
+[lstm pembina] final h=168 seed=1: 73 épocas, 257 s
+[lstm pembina] final h=168 seed=2: 74 épocas, 262 s
+[lstm pembina] final h=168 seed=3: 49 épocas, 173 s
+[lstm pembina] final h=168 seed=4: 33 épocas, 116 s

@@ -3,3 +3,7 @@
 data/raw/*.csv -text -diff
 # dados processados: sempre LF, para que gerar de novo em qualquer sistema não apareça como mudança
 data/processed/*.csv text eol=lf -diff
+# resultados: tabelas sempre em LF, pelo mesmo motivo; previsões e estudos do Optuna são binários
+results/**/*.csv text eol=lf -diff
+*.parquet binary
+*.db binary

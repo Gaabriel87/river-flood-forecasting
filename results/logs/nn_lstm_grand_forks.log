@@ -1,0 +1,46 @@
+[I 2026-10-17 00:47:42,587] A new study created in RDB with name: lstm_grand_forks
+[lstm grand_forks] trial 0: RMSE val=0.1696 L=120 {'lr': 0.0012520653814999472, 'dropout': 0.21455680991172585, 'units': 96, 'L': 120, 'layers': 2} (11 épocas, 101 s)
+[I 2026-10-17 00:49:34,506] Trial 0 finished with value: 0.1696141537274271 and parameters: {'lr': 0.0012520653814999472, 'dropout': 0.21455680991172585, 'units': 96, 'L': 120, 'layers': 2}. Best is trial 0 with value: 0.1696141537274271.
+[lstm grand_forks] trial 1: RMSE val=0.1646 L=168 {'lr': 0.0019578897201213002, 'dropout': 0.13127616337880774, 'units': 128, 'L': 168, 'layers': 2} (24 épocas, 430 s)
+[I 2026-10-17 00:56:58,178] Trial 1 finished with value: 0.16464449866158817 and parameters: {'lr': 0.0019578897201213002, 'dropout': 0.13127616337880774, 'units': 128, 'L': 168, 'layers': 2}. Best is trial 1 with value: 0.16464449866158817.
+[lstm grand_forks] trial 2: RMSE val=0.1598 L=168 {'lr': 0.0038322168504927897, 'dropout': 0.15866847592587133, 'units': 96, 'L': 168, 'layers': 1} (34 épocas, 161 s)
+[I 2026-10-17 00:59:43,759] Trial 2 finished with value: 0.1597732627056605 and parameters: {'lr': 0.0038322168504927897, 'dropout': 0.15866847592587133, 'units': 96, 'L': 168, 'layers': 1}. Best is trial 2 with value: 0.1597732627056605.
+[I 2026-10-17 01:02:20,326] Trial 3 pruned. 
+[I 2026-10-17 01:02:35,246] Trial 4 pruned. 
+[I 2026-10-17 01:05:49,802] Trial 5 pruned. 
+[I 2026-10-17 01:06:02,331] Trial 6 pruned. 
+[I 2026-10-17 01:08:27,759] Trial 7 pruned. 
+[I 2026-10-17 01:09:28,112] Trial 8 pruned. 
+[I 2026-10-17 01:09:38,948] Trial 9 pruned. 
+[I 2026-10-17 01:10:07,597] Trial 10 pruned. 
+[I 2026-10-17 01:12:12,937] Trial 11 pruned. 
+[I 2026-10-17 01:14:45,767] Trial 12 pruned. 
+[I 2026-10-17 01:15:19,949] Trial 13 pruned. 
+[lstm grand_forks] trial 14: RMSE val=0.1606 L=168 {'lr': 0.003257127509976272, 'dropout': 0.10398892848328499, 'units': 96, 'L': 168, 'layers': 1} (23 épocas, 109 s)
+[I 2026-10-17 01:17:13,598] Trial 14 finished with value: 0.16058520641297055 and parameters: {'lr': 0.003257127509976272, 'dropout': 0.10398892848328499, 'units': 96, 'L': 168, 'layers': 1}. Best is trial 2 with value: 0.1597732627056605.
+[lstm grand_forks] melhor configuração: {'lr': 0.0038322168504927897, 'dropout': 0.15866847592587133, 'units': 96, 'L': 168, 'layers': 1}
+[lstm grand_forks] final h=6 seed=0: 90 épocas, 425 s
+[lstm grand_forks] final h=6 seed=1: 75 épocas, 360 s
+[lstm grand_forks] final h=6 seed=2: 112 épocas, 529 s
+[lstm grand_forks] final h=6 seed=3: 93 épocas, 438 s
+[lstm grand_forks] final h=6 seed=4: 68 épocas, 322 s
+[lstm grand_forks] final h=12 seed=0: 88 épocas, 415 s
+[lstm grand_forks] final h=12 seed=1: 110 épocas, 523 s
+[lstm grand_forks] final h=12 seed=2: 67 épocas, 317 s
+[lstm grand_forks] final h=12 seed=3: 75 épocas, 352 s
+[lstm grand_forks] final h=12 seed=4: 63 épocas, 299 s
+[lstm grand_forks] final h=24 seed=0: 111 épocas, 524 s
+[lstm grand_forks] final h=24 seed=1: 54 épocas, 253 s
+[lstm grand_forks] final h=24 seed=2: 37 épocas, 172 s
+[lstm grand_forks] final h=24 seed=3: 51 épocas, 238 s
+[lstm grand_forks] final h=24 seed=4: 85 épocas, 399 s
+[lstm grand_forks] final h=72 seed=0: 45 épocas, 210 s
+[lstm grand_forks] final h=72 seed=1: 38 épocas, 174 s
+[lstm grand_forks] final h=72 seed=2: 27 épocas, 125 s
+[lstm grand_forks] final h=72 seed=3: 27 épocas, 124 s
+[lstm grand_forks] final h=72 seed=4: 55 épocas, 252 s
+[lstm grand_forks] final h=168 seed=0: 47 épocas, 211 s
+[lstm grand_forks] final h=168 seed=1: 37 épocas, 165 s
+[lstm grand_forks] final h=168 seed=2: 41 épocas, 183 s
+[lstm grand_forks] final h=168 seed=3: 47 épocas, 211 s
+[lstm grand_forks] final h=168 seed=4: 44 épocas, 199 s

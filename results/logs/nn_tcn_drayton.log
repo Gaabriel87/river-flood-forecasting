@@ -1,0 +1,46 @@
+[I 2026-10-16 21:49:20,698] A new study created in RDB with name: tcn_drayton
+[tcn drayton] trial 0: RMSE val=0.2609 L=43 {'lr': 0.0012520653814999472, 'dropout': 0.21455680991172585, 'units': 96, 'kernel': 4, 'blocks_k4': 3} (9 épocas, 22 s)
+[I 2026-10-16 21:49:45,432] Trial 0 finished with value: 0.26086661582101794 and parameters: {'lr': 0.0012520653814999472, 'dropout': 0.21455680991172585, 'units': 96, 'kernel': 4, 'blocks_k4': 3}. Best is trial 0 with value: 0.26086661582101794.
+[tcn drayton] trial 1: RMSE val=0.2464 L=57 {'lr': 0.0019578897201213002, 'dropout': 0.13127616337880774, 'units': 128, 'kernel': 5, 'blocks_k5': 3} (18 épocas, 61 s)
+[I 2026-10-16 21:50:46,526] Trial 1 finished with value: 0.24636448744124756 and parameters: {'lr': 0.0019578897201213002, 'dropout': 0.13127616337880774, 'units': 128, 'kernel': 5, 'blocks_k5': 3}. Best is trial 1 with value: 0.24636448744124756.
+[tcn drayton] trial 2: RMSE val=0.2464 L=57 {'lr': 0.0038322168504927897, 'dropout': 0.15866847592587133, 'units': 96, 'kernel': 5, 'blocks_k5': 3} (24 épocas, 67 s)
+[I 2026-10-16 21:51:53,946] Trial 2 finished with value: 0.24643073511751565 and parameters: {'lr': 0.0038322168504927897, 'dropout': 0.15866847592587133, 'units': 96, 'kernel': 5, 'blocks_k5': 3}. Best is trial 1 with value: 0.24636448744124756.
+[I 2026-10-16 21:52:26,168] Trial 3 pruned. 
+[I 2026-10-16 21:52:45,892] Trial 4 pruned. 
+[I 2026-10-16 21:53:18,764] Trial 5 pruned. 
+[I 2026-10-16 21:53:28,964] Trial 6 pruned. 
+[I 2026-10-16 21:54:05,986] Trial 7 pruned. 
+[I 2026-10-16 21:54:41,833] Trial 8 pruned. 
+[tcn drayton] trial 9: RMSE val=0.2459 L=61 {'lr': 0.002194197617900577, 'dropout': 0.06311476832215226, 'units': 32, 'kernel': 3, 'blocks_k3': 4} (25 épocas, 42 s)
+[I 2026-10-16 21:55:24,334] Trial 9 finished with value: 0.24594809369178072 and parameters: {'lr': 0.002194197617900577, 'dropout': 0.06311476832215226, 'units': 32, 'kernel': 3, 'blocks_k3': 4}. Best is trial 9 with value: 0.24594809369178072.
+[I 2026-10-16 21:55:59,995] Trial 10 pruned. 
+[I 2026-10-16 21:56:18,596] Trial 11 pruned. 
+[I 2026-10-16 21:56:31,819] Trial 12 pruned. 
+[I 2026-10-16 21:56:53,820] Trial 13 pruned. 
+[I 2026-10-16 21:57:40,990] Trial 14 pruned. 
+[tcn drayton] melhor configuração: {'lr': 0.002194197617900577, 'dropout': 0.06311476832215226, 'units': 32, 'kernel': 3, 'blocks': 4, 'L': 61}
+[tcn drayton] final h=6 seed=0: 48 épocas, 71 s
+[tcn drayton] final h=6 seed=1: 50 épocas, 74 s
+[tcn drayton] final h=6 seed=2: 36 épocas, 57 s
+[tcn drayton] final h=6 seed=3: 35 épocas, 54 s
+[tcn drayton] final h=6 seed=4: 38 épocas, 56 s
+[tcn drayton] final h=12 seed=0: 42 épocas, 62 s
+[tcn drayton] final h=12 seed=1: 65 épocas, 103 s
+[tcn drayton] final h=12 seed=2: 36 épocas, 60 s
+[tcn drayton] final h=12 seed=3: 42 épocas, 72 s
+[tcn drayton] final h=12 seed=4: 54 épocas, 91 s
+[tcn drayton] final h=24 seed=0: 37 épocas, 62 s
+[tcn drayton] final h=24 seed=1: 45 épocas, 74 s
+[tcn drayton] final h=24 seed=2: 48 épocas, 77 s
+[tcn drayton] final h=24 seed=3: 32 épocas, 55 s
+[tcn drayton] final h=24 seed=4: 48 épocas, 70 s
+[tcn drayton] final h=72 seed=0: 43 épocas, 71 s
+[tcn drayton] final h=72 seed=1: 27 épocas, 41 s
+[tcn drayton] final h=72 seed=2: 54 épocas, 81 s
+[tcn drayton] final h=72 seed=3: 40 épocas, 60 s
+[tcn drayton] final h=72 seed=4: 31 épocas, 46 s
+[tcn drayton] final h=168 seed=0: 53 épocas, 81 s
+[tcn drayton] final h=168 seed=1: 55 épocas, 82 s
+[tcn drayton] final h=168 seed=2: 31 épocas, 47 s
+[tcn drayton] final h=168 seed=3: 72 épocas, 101 s
+[tcn drayton] final h=168 seed=4: 63 épocas, 87 s

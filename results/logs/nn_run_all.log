@@ -1,0 +1,13 @@
+tcn drayton: código 0, 37 min
+tcn pembina: código 0, 101 min
+tcn grand_forks: código 0, 115 min
+gru grand_forks: código 0, 141 min
+lstm grand_forks: código 0, 157 min
+lstm drayton: código 0, 55 min
+gru pembina: código 0, 285 min
+mlp grand_forks: código 0, 2 min
+mlp drayton: código 0, 2 min
+mlp pembina: código 0, 3 min
+lstm pembina: código 0, 149 min
+gru drayton: código 0, 490 min
+todos os pares terminaram

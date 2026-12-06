@@ -1,0 +1,4 @@
+station,site,hours_total,missing_raw_pct,gaps_interpolated,hours_interpolated,gaps_removed,hours_removed,segments,min_ft,max_ft,max_time,train_hours_valid,val_hours_valid,test_hours_valid
+Grand Forks,05082500,106656,1.9,62,74,49,2004,50,15.14,49.83,2011-04-14 13:00:00+00:00,73075,15859,15718
+Drayton,05092000,106656,6.8,12,37,29,7238,30,10.98,43.82,2009-04-06 17:00:00+00:00,68010,15577,15831
+Pembina,05102490,106656,2.7,9,9,31,2912,32,8.72,52.71,2009-04-15 19:00:00+00:00,73843,13902,15999

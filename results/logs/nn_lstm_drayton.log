@@ -1,0 +1,50 @@
+[I 2026-10-17 03:24:36,744] A new study created in RDB with name: lstm_drayton
+[lstm drayton] trial 0: RMSE val=0.2482 L=120 {'lr': 0.0012520653814999472, 'dropout': 0.21455680991172585, 'units': 96, 'L': 120, 'layers': 2} (25 épocas, 215 s)
+[I 2026-10-17 03:28:23,102] Trial 0 finished with value: 0.24816692106468116 and parameters: {'lr': 0.0012520653814999472, 'dropout': 0.21455680991172585, 'units': 96, 'L': 120, 'layers': 2}. Best is trial 0 with value: 0.24816692106468116.
+[lstm drayton] trial 1: RMSE val=0.2475 L=168 {'lr': 0.0019578897201213002, 'dropout': 0.13127616337880774, 'units': 128, 'L': 168, 'layers': 2} (21 épocas, 355 s)
+[I 2026-10-17 03:34:31,252] Trial 1 finished with value: 0.2475464838792474 and parameters: {'lr': 0.0019578897201213002, 'dropout': 0.13127616337880774, 'units': 128, 'L': 168, 'layers': 2}. Best is trial 1 with value: 0.2475464838792474.
+[lstm drayton] trial 2: RMSE val=0.2434 L=168 {'lr': 0.0038322168504927897, 'dropout': 0.15866847592587133, 'units': 96, 'L': 168, 'layers': 1} (21 épocas, 94 s)
+[I 2026-10-17 03:36:09,282] Trial 2 finished with value: 0.24342812381643256 and parameters: {'lr': 0.0038322168504927897, 'dropout': 0.15866847592587133, 'units': 96, 'L': 168, 'layers': 1}. Best is trial 2 with value: 0.24342812381643256.
+[I 2026-10-17 03:38:34,675] Trial 3 pruned. 
+[lstm drayton] trial 4: RMSE val=0.2429 L=144 {'lr': 0.009062263471261952, 'dropout': 0.23974756926501706, 'units': 64, 'L': 144, 'layers': 1} (12 épocas, 28 s)
+[I 2026-10-17 03:39:04,110] Trial 4 finished with value: 0.2429113592244696 and parameters: {'lr': 0.009062263471261952, 'dropout': 0.23974756926501706, 'units': 64, 'L': 144, 'layers': 1}. Best is trial 4 with value: 0.2429113592244696.
+[I 2026-10-17 03:40:17,122] Trial 5 pruned. 
+[I 2026-10-17 03:40:29,158] Trial 6 pruned. 
+[I 2026-10-17 03:42:25,911] Trial 7 pruned. 
+[I 2026-10-17 03:43:16,949] Trial 8 pruned. 
+[I 2026-10-17 03:43:27,409] Trial 9 pruned. 
+[lstm drayton] trial 10: RMSE val=0.2424 L=96 {'lr': 0.00626190994912262, 'dropout': 0.29358831786864137, 'units': 64, 'L': 96, 'layers': 1} (17 épocas, 27 s)
+[I 2026-10-17 03:43:55,227] Trial 10 finished with value: 0.24237753040284857 and parameters: {'lr': 0.00626190994912262, 'dropout': 0.29358831786864137, 'units': 64, 'L': 96, 'layers': 1}. Best is trial 10 with value: 0.24237753040284857.
+[lstm drayton] trial 11: RMSE val=0.2403 L=120 {'lr': 0.008247148114325444, 'dropout': 0.2672751896372509, 'units': 64, 'L': 120, 'layers': 1} (12 épocas, 23 s)
+[I 2026-10-17 03:44:20,102] Trial 11 finished with value: 0.24029681756717433 and parameters: {'lr': 0.008247148114325444, 'dropout': 0.2672751896372509, 'units': 64, 'L': 120, 'layers': 1}. Best is trial 11 with value: 0.24029681756717433.
+[lstm drayton] trial 12: RMSE val=0.2417 L=96 {'lr': 0.008671894254685552, 'dropout': 0.24817136394936656, 'units': 64, 'L': 96, 'layers': 2} (27 épocas, 100 s)
+[I 2026-10-17 03:46:02,770] Trial 12 finished with value: 0.24172656393421252 and parameters: {'lr': 0.008671894254685552, 'dropout': 0.24817136394936656, 'units': 64, 'L': 96, 'layers': 2}. Best is trial 11 with value: 0.24029681756717433.
+[I 2026-10-17 03:46:44,175] Trial 13 pruned. 
+[lstm drayton] trial 14: RMSE val=0.2429 L=96 {'lr': 0.003515768268221448, 'dropout': 0.19327385821887683, 'units': 32, 'L': 96, 'layers': 1} (22 épocas, 16 s)
+[I 2026-10-17 03:47:00,766] Trial 14 finished with value: 0.24292111701894561 and parameters: {'lr': 0.003515768268221448, 'dropout': 0.19327385821887683, 'units': 32, 'L': 96, 'layers': 1}. Best is trial 11 with value: 0.24029681756717433.
+[lstm drayton] melhor configuração: {'lr': 0.008247148114325444, 'dropout': 0.2672751896372509, 'units': 64, 'L': 120, 'layers': 1}
+[lstm drayton] final h=6 seed=0: 24 épocas, 49 s
+[lstm drayton] final h=6 seed=1: 24 épocas, 47 s
+[lstm drayton] final h=6 seed=2: 50 épocas, 97 s
+[lstm drayton] final h=6 seed=3: 23 épocas, 45 s
+[lstm drayton] final h=6 seed=4: 23 épocas, 46 s
+[lstm drayton] final h=12 seed=0: 25 épocas, 48 s
+[lstm drayton] final h=12 seed=1: 24 épocas, 46 s
+[lstm drayton] final h=12 seed=2: 25 épocas, 48 s
+[lstm drayton] final h=12 seed=3: 23 épocas, 44 s
+[lstm drayton] final h=12 seed=4: 62 épocas, 120 s
+[lstm drayton] final h=24 seed=0: 37 épocas, 71 s
+[lstm drayton] final h=24 seed=1: 44 épocas, 84 s
+[lstm drayton] final h=24 seed=2: 24 épocas, 47 s
+[lstm drayton] final h=24 seed=3: 23 épocas, 44 s
+[lstm drayton] final h=24 seed=4: 24 épocas, 46 s
+[lstm drayton] final h=72 seed=0: 23 épocas, 44 s
+[lstm drayton] final h=72 seed=1: 55 épocas, 105 s
+[lstm drayton] final h=72 seed=2: 45 épocas, 86 s
+[lstm drayton] final h=72 seed=3: 53 épocas, 103 s
+[lstm drayton] final h=72 seed=4: 43 épocas, 82 s
+[lstm drayton] final h=168 seed=0: 61 épocas, 113 s
+[lstm drayton] final h=168 seed=1: 70 épocas, 134 s
+[lstm drayton] final h=168 seed=2: 37 épocas, 68 s
+[lstm drayton] final h=168 seed=3: 75 épocas, 139 s
+[lstm drayton] final h=168 seed=4: 64 épocas, 120 s

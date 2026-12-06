@@ -1,0 +1,4 @@
+station,Fs_annual_daily_means,Ft_annual_daily_means,Fs_daily_hourly,daily_amplitude_ft,longest_train_segment_h,daily_days_interpolated
+Grand Forks,0.272,0.118,0.0,0.029,19943,36
+Drayton,0.336,0.121,0.0,0.074,11352,256
+Pembina,0.387,0.218,0.0,0.042,17678,12
