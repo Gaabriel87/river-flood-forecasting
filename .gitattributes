@@ -1,0 +1,3 @@
+* text=auto
+# dados brutos: guardados byte a byte, sem conversão de fim de linha nem diff
+data/raw/*.csv -text -diff

@@ -1,0 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+dataretrieval==1.4.0
+matplotlib==3.11.2
+numpy==2.5.4
+optuna==5.0.0
+pandas==3.0.6
+pyarrow==26.0.0
+scikit-learn==1.9.1
+scipy==1.18.1
+statsmodels==0.15.0
+torch==2.14.1+cpu; sys_platform != "darwin"
+torch==2.14.1; sys_platform == "darwin"

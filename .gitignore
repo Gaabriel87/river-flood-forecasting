@@ -1,0 +1,17 @@
+# ambiente e cache
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# gerados pelos scripts (as figuras do README ficam em docs/figures/)
+data/processed/
+data/raw/ana/
+results/
+
+# editor e sistema
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
