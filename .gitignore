@@ -5,7 +5,7 @@ __pycache__/
 .ruff_cache/
 
 # gerados pelos scripts (as figuras do README ficam em docs/figures/)
-data/processed/
+data/processed/uruguai/
 data/raw/ana/
 results/
 

@@ -1,3 +1,5 @@
 * text=auto
 # dados brutos: guardados byte a byte, sem conversão de fim de linha nem diff
 data/raw/*.csv -text -diff
+# dados processados: sempre LF, para que gerar de novo em qualquer sistema não apareça como mudança
+data/processed/*.csv text eol=lf -diff

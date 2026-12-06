@@ -150,6 +150,7 @@ repositório numa pasta de caminho curto ou ative o suporte a caminhos longos do
 
 ```
 data/raw/            dados brutos do USGS (os mesmos usados no artigo)
+data/processed/      séries horárias limpas, geradas por src/preprocess.py
 src/                 código, um script por etapa
   config.py            estações, período, divisão, horizontes e sementes
   common.py            conjunto de avaliação comum e métricas
@@ -158,13 +159,24 @@ docs/figures/        figuras deste README
 requirements.txt     versões exatas das bibliotecas
 
 Criadas ao rodar (fora do Git):
-data/processed/      séries horárias limpas
 results/tables/      tabelas (CSV)
 results/figures/     figuras (PNG)
 results/predictions/ previsões de validação e teste de cada modelo (Parquet)
 results/optuna/      estudos do Optuna e melhores configurações das redes
 results/logs/        registro do treino das redes
 ```
+
+### Dados processados
+
+Cada arquivo `data/processed/<estação>_hourly.csv` tem uma linha por hora, de 01/11/2007 a 31/12/2019 (106.656 linhas):
+
+| Coluna | Conteúdo |
+|---|---|
+| `time` | Hora, em UTC |
+| `level` | Nível médio da hora, em pés; vazio nas lacunas de mais de 8 h |
+| `interpolated` | `True` se o valor foi interpolado (lacuna de até 8 h) |
+| `segment` | Número do trecho contínuo; vazio nas lacunas de mais de 8 h |
+| `split` | Conjunto: `train`, `val` ou `test` |
 
 ## Reprodução, etapa por etapa
 
