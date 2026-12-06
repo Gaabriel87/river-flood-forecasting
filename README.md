@@ -1,5 +1,8 @@
 # Previsão de nível de rio para alerta de cheias
 
+**Gabriel Monteiro de Andrade Fonseca** · Programa de Pós-Graduação em Engenharia da Computação (PPGEC), Universidade de
+Pernambuco (UPE), Campus Caruaru
+
 Código e dados do artigo **"Previsão de nível de rio para alerta de cheias"** (PPGEC/UPE, 2026), que replica e estende
 Atashi et al. (2022) no Red River of the North (EUA). São comparados sete modelos (random walk, SARIMA, Random Forest,
 MLP, LSTM, GRU e TCN) na previsão do nível horário de três estações do USGS, em horizontes de 6 h a 1 semana.
@@ -23,13 +26,88 @@ defasagem entre Grand Forks e Drayton e com 7 h entre Drayton e Pembina:
 
 ![Correlação cruzada entre as estações, por defasagem em horas](docs/figures/fig_ccf.png)
 
-O random walk é a referência que os outros modelos precisam superar. RMSE na **validação**, em pés:
+## Resultados
 
-| Estação | 6 h | 12 h | 1 dia | 3 dias | 1 semana |
-|---|---|---|---|---|---|
-| Grand Forks | 0,087 | 0,170 | 0,331 | 0,886 | 1,631 |
-| Drayton | 0,143 | 0,282 | 0,551 | 1,513 | 2,968 |
-| Pembina | 0,159 | 0,316 | 0,621 | 1,718 | 3,423 |
+Resultados no conjunto de teste (março de 2018 a dezembro de 2019), avaliado uma única vez:
+
+- **As redes neurais tiveram o menor erro médio** nas 15 combinações de estação e horizonte. O RMSE do random walk caiu em
+  até 80% em 6 h e 35% em 1 semana.
+- **A vantagem sobre o SARIMA é pequena:** de 1% a 14%, e significativa em 7 dos 15 casos.
+- **Nas cheias, o SARIMA foi melhor em 1 semana**, nas três estações. Um erro médio menor não garante previsões melhores
+  nos picos, que são o que importa para o alerta.
+- **Com 1 semana de antecedência, nenhum modelo antecipa o início da subida.** Todos usam só o nível da própria estação; o
+  próximo passo é incluir as estações de montante.
+
+![Redução do RMSE em relação ao random walk no teste, por estação e horizonte](docs/figures/fig_skill_test.png)
+
+### Melhor rede × SARIMA
+
+Em negrito, as diferenças significativas a 5%.
+
+| Estação | Horizonte | Melhor rede | RMSE da rede (ft) | RMSE do SARIMA (ft) | Redução | p (Diebold–Mariano) |
+|---|---|---|---|---|---|---|
+| Grand Forks | 6 h | LSTM | 0,053 | 0,057 | 6,2% | **0,007** |
+| Grand Forks | 12 h | LSTM | 0,111 | 0,125 | 11,7% | **< 0,001** |
+| Grand Forks | 1 dia | LSTM | 0,263 | 0,289 | 8,8% | **< 0,001** |
+| Grand Forks | 3 dias | TCN | 1,219 | 1,331 | 8,4% | 0,232 |
+| Grand Forks | 1 semana | GRU | 3,001 | 3,479 | 13,7% | 0,124 |
+| Drayton | 6 h | GRU | 0,034 | 0,035 | 0,9% | 0,261 |
+| Drayton | 12 h | TCN | 0,074 | 0,074 | 1,1% | 0,110 |
+| Drayton | 1 dia | MLP | 0,175 | 0,180 | 2,5% | 0,144 |
+| Drayton | 3 dias | GRU | 0,847 | 0,939 | 9,8% | **0,044** |
+| Drayton | 1 semana | TCN | 2,899 | 3,022 | 4,1% | 0,433 |
+| Pembina | 6 h | TCN | 0,040 | 0,041 | 2,3% | **0,031** |
+| Pembina | 12 h | TCN | 0,088 | 0,088 | 0,9% | 0,362 |
+| Pembina | 1 dia | LSTM | 0,193 | 0,206 | 6,3% | **0,028** |
+| Pembina | 3 dias | LSTM | 0,870 | 0,963 | 9,7% | **0,011** |
+| Pembina | 1 semana | TCN | 2,803 | 3,064 | 8,5% | 0,070 |
+
+### Nas horas de cheia, 1 semana à frente
+
+RMSE (ft) nas horas com nível acima do percentil 95 do treino. Em negrito, o menor de cada estação.
+
+| Modelo | Grand Forks | Drayton | Pembina |
+|---|---|---|---|
+| Random walk | 9,291 | 5,426 | 5,361 |
+| SARIMA | **6,475** | **1,761** | **2,093** |
+| Random Forest | 8,628 | 5,293 | 4,134 |
+| MLP | 7,381 | 3,357 | 3,226 |
+| LSTM | 7,209 | 3,734 | 3,046 |
+| GRU | 7,097 | 3,372 | 2,738 |
+| TCN | 7,537 | 3,632 | 2,892 |
+
+![Nível observado e previsto em Pembina na cheia de 2019, 1 dia e 1 semana à frente](docs/figures/fig_flood_test.png)
+
+<details>
+<summary><b>RMSE de todos os modelos no teste</b></summary>
+
+Em pés. Nas redes, média ± desvio padrão entre 5 sementes. Em negrito, o menor de cada estação e horizonte.
+
+| Estação | Modelo | 6 h | 12 h | 1 dia | 3 dias | 1 semana |
+|---|---|---|---|---|---|---|
+| Grand Forks | Random walk | 0,192 | 0,380 | 0,749 | 2,092 | 3,933 |
+| Grand Forks | SARIMA | 0,057 | 0,125 | 0,289 | 1,331 | 3,479 |
+| Grand Forks | Random Forest | 0,068 | 0,141 | 0,328 | 1,371 | 3,301 |
+| Grand Forks | MLP | 0,059 ± 0,001 | 0,124 ± 0,001 | 0,288 ± 0,008 | 1,255 ± 0,020 | 3,081 ± 0,088 |
+| Grand Forks | LSTM | **0,053 ± 0,001** | **0,111 ± 0,002** | **0,263 ± 0,007** | 1,247 ± 0,035 | 3,004 ± 0,033 |
+| Grand Forks | GRU | 0,054 ± 0,001 | 0,115 ± 0,003 | 0,265 ± 0,013 | 1,268 ± 0,024 | **3,001 ± 0,068** |
+| Grand Forks | TCN | 0,055 ± 0,001 | 0,115 ± 0,002 | 0,264 ± 0,007 | **1,219 ± 0,021** | 3,061 ± 0,078 |
+| Drayton | Random walk | 0,170 | 0,339 | 0,674 | 1,960 | 4,168 |
+| Drayton | SARIMA | 0,035 | 0,074 | 0,180 | 0,939 | 3,022 |
+| Drayton | Random Forest | 0,055 | 0,113 | 0,249 | 1,042 | 3,416 |
+| Drayton | MLP | 0,038 ± 0,002 | 0,075 ± 0,001 | **0,175 ± 0,005** | 0,881 ± 0,008 | 2,920 ± 0,070 |
+| Drayton | LSTM | 0,038 ± 0,001 | 0,079 ± 0,001 | 0,181 ± 0,003 | 0,922 ± 0,034 | 2,975 ± 0,082 |
+| Drayton | GRU | **0,034 ± 0,000** | 0,076 ± 0,002 | 0,179 ± 0,011 | **0,847 ± 0,022** | 2,921 ± 0,127 |
+| Drayton | TCN | 0,036 ± 0,001 | **0,074 ± 0,000** | 0,179 ± 0,008 | 0,943 ± 0,016 | **2,899 ± 0,078** |
+| Pembina | Random walk | 0,177 | 0,352 | 0,697 | 2,023 | 4,327 |
+| Pembina | SARIMA | 0,041 | 0,088 | 0,206 | 0,963 | 3,064 |
+| Pembina | Random Forest | 0,052 | 0,118 | 0,254 | 1,081 | 3,284 |
+| Pembina | MLP | 0,041 ± 0,001 | 0,091 ± 0,002 | 0,208 ± 0,006 | 0,916 ± 0,026 | 2,950 ± 0,070 |
+| Pembina | LSTM | 0,041 ± 0,001 | 0,090 ± 0,002 | **0,193 ± 0,003** | **0,870 ± 0,055** | 2,870 ± 0,072 |
+| Pembina | GRU | 0,042 ± 0,001 | 0,091 ± 0,004 | 0,199 ± 0,006 | 0,938 ± 0,051 | 2,810 ± 0,037 |
+| Pembina | TCN | **0,040 ± 0,001** | **0,088 ± 0,001** | 0,197 ± 0,002 | 0,875 ± 0,029 | **2,803 ± 0,043** |
+
+</details>
 
 ## Começo rápido
 
@@ -43,13 +121,21 @@ python -m pip install -r requirements.txt
 
 No Linux ou macOS, ative com `source .venv/bin/activate`.
 
-Estes três comandos levam cerca de 1 minuto e geram a tabela acima, sem treinar nenhum modelo pesado:
+Estes três comandos levam cerca de 1 minuto e avaliam o random walk, a referência que os outros modelos precisam superar:
 
 ```bash
 python src/preprocess.py
 python src/random_walk.py
 python src/final_report.py val
 ```
+
+O RMSE na **validação**, em pés, deve ser este:
+
+| Estação | 6 h | 12 h | 1 dia | 3 dias | 1 semana |
+|---|---|---|---|---|---|
+| Grand Forks | 0,087 | 0,170 | 0,331 | 0,886 | 1,631 |
+| Drayton | 0,143 | 0,282 | 0,551 | 1,513 | 2,968 |
+| Pembina | 0,159 | 0,316 | 0,621 | 1,718 | 3,423 |
 
 `final_report.py` usa os modelos que já tiverem previsões salvas; os demais entram conforme forem treinados.
 
@@ -175,6 +261,11 @@ Actions roda os testes e o começo rápido a cada push.
 
 U.S. Geological Survey, [Water Data for the Nation](https://waterdata.usgs.gov/): estações 05082500 (Grand Forks),
 05092000 (Drayton) e 05102490 (Pembina), parâmetro 00065 (altura da régua, em pés).
+
+## Como citar
+
+FONSECA, Gabriel Monteiro de Andrade. **Previsão de nível de rio para alerta de cheias**. Caruaru: Universidade de
+Pernambuco, Programa de Pós-Graduação em Engenharia da Computação, 2026.
 
 ## Referência
 
