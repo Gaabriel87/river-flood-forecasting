@@ -283,3 +283,7 @@ Pernambuco, Programa de Pós-Graduação em Engenharia da Computação, 2026.
 
 ATASHI, V. et al. Water level forecasting using deep learning time-series analysis: a case study of Red River of the
 North. *Water*, v. 14, n. 12, 1971, 2022. DOI: 10.3390/w14121971.
+
+## Licença
+
+Código sob a [licença MIT](LICENSE). Os dados brutos são do USGS e de domínio público.
